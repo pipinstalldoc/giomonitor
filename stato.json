@@ -227,7 +227,7 @@
       "url": "https://megacomics.eu/product/lorcana-24-booster-box-hyperia-city-eng/"
     },
     "27915": {
-      "disponibile": false,
+      "disponibile": true,
       "nome": "POKEMON &#8211; SET ALLENATORE FUORI CLASSE DOMINIO DELTA &#8211; (ITA)",
       "url": "https://megacomics.eu/product/pokemon-set-allenatore-fuori-classe-dominio-delta-ita/"
     },
@@ -3402,7 +3402,7 @@
       "url": "https://megacomics.eu/product/dragon-ball-super-card-game-fusion-world-box-story-24-booster-st02-eng/"
     },
     "26098": {
-      "disponibile": true,
+      "disponibile": false,
       "nome": "DRAGON BALL SUPER  CARD GAME FUSION WORLD &#8211; BOX 24 BOOSTER &#8211; FB12 &#8211; (ENG)",
       "url": "https://megacomics.eu/product/dragon-ball-super-card-game-fusion-world-box-24-booster-fb12-eng/"
     },
@@ -3462,7 +3462,7 @@
       "url": "https://megacomics.eu/product/justice-league-international-vol-2-intorno-al-mondo-panini-comics/"
     },
     "26079": {
-      "disponibile": true,
+      "disponibile": false,
       "nome": "JUSTICE LEAGUE INTERNATIONAL VOL.1 &#8211; RINASCITA &#8211; PANINI COMICS",
       "url": "https://megacomics.eu/product/justice-league-international-vol-1-rinascita-panini-comics/"
     },
@@ -4732,7 +4732,7 @@
       "url": "https://megacomics.eu/product/g243-miti-e-leggende-fantasmi-hobby-e-work-italiana-editrice/"
     },
     "28028": {
-      "disponibile": true,
+      "disponibile": false,
       "nome": "[G243] L&#8217;educazione morale nella scuola materna. Editrice La Scuola.",
       "url": "https://megacomics.eu/product/g243-leducazione-morale-nella-scuola-materna-editrice-la-scuola/"
     },
@@ -4752,7 +4752,7 @@
       "url": "https://megacomics.eu/product/star-wars-unlimited-4-twin-suns-deck-box-display-ita/"
     },
     "28125": {
-      "disponibile": true,
+      "disponibile": false,
       "nome": "MAZINGER Z OMNIBUS &#8211; GONAGAI &#8211; JPOP",
       "url": "https://megacomics.eu/product/mazinger-z-omnibus-gonagai-jpop/"
     },
@@ -9640,6 +9640,76 @@
       "disponibile": true,
       "nome": "POKEMON – MAZZO CAMPIONATI MONDIALI 2024 – EVAN PAVELSKI – REGIDRAGO VSTAR – (ITA)",
       "url": "https://megacomics.eu/product/pokemon-mazzo-campionati-mondiali-2024-evan-pavelski-regidrago-vstar-ita/"
+    },
+    "28276": {
+      "disponibile": true,
+      "nome": "YU GI OH! &#8211; I MAGNIFICI MAESTRI &#8211; (ITA)",
+      "url": "https://megacomics.eu/product/yu-gi-oh-i-magnifici-maestri-ita/"
+    },
+    "28274": {
+      "disponibile": true,
+      "nome": "HELL BREAK &#8211; 24 BOOSTER BOX &#8211; (ENG)",
+      "url": "https://megacomics.eu/product/hell-break-24-booster-box-ita/"
+    },
+    "28271": {
+      "disponibile": true,
+      "nome": "DIGIMON CARD GAME &#8211; 24 BOOSTER BOX &#8211; BT29 &#8211; WORLD EXPLORERS &#8211; (ENG)",
+      "url": "https://megacomics.eu/product/digimon-card-game-24-booster-box-bt29-world-explorers-eng/"
+    },
+    "28269": {
+      "disponibile": true,
+      "nome": "ONE PIECE &#8211; DOUBLE PACK SET VOL.15 &#8211; DP15 &#8211; (ENG)",
+      "url": "https://megacomics.eu/product/one-piece-double-pack-set-vol-15-dp15-eng/"
+    },
+    "28266": {
+      "disponibile": true,
+      "nome": "ONE PIECE &#8211; 24 BOOSTER BOX &#8211; OP-20 &#8211; (ENG)",
+      "url": "https://megacomics.eu/product/one-piece-24-booster-box-op-20-eng/"
+    },
+    "28254": {
+      "disponibile": true,
+      "nome": "MAGIC THE GATHERING &#8211; MAZZO COMMANDER &#8211; FLOTTA DELLA FEDERAZIONE -(ITA)",
+      "url": "https://megacomics.eu/product/magic-the-gathering-mazzo-commander-flotta-della-federazione-ita/"
+    },
+    "28252": {
+      "disponibile": true,
+      "nome": "MAGIC THE GATHERING &#8211; MAZZO COMMANDER &#8211; FURIA KLINGON &#8211; (ITA)",
+      "url": "https://megacomics.eu/product/magic-the-gathering-mazzo-commander-furia-klingon-ita/"
+    },
+    "28250": {
+      "disponibile": true,
+      "nome": "ONEPIECE &#8211; 24 BOOSTER BOX &#8211; OP-18 &#8211; THE DOMINANCE OF GOD 4TH ANNIVERSARY &#8211; (ENG)",
+      "url": "https://megacomics.eu/product/onepiece-24-booster-box-op-18-the-dominance-of-god-4th-anniversary-eng/"
+    },
+    "28248": {
+      "disponibile": true,
+      "nome": "[BAT] MATMAN DI AZZARELLO E RISSO -PANINI COMICS",
+      "url": "https://megacomics.eu/product/bat-matman-di-azzarello-e-risso-panini-comics/"
+    },
+    "28246": {
+      "disponibile": true,
+      "nome": "[BAT] BATMAN DEAHBLOW &#8211; PANINI COMICS",
+      "url": "https://megacomics.eu/product/bat-batman-deahblow-panini-comics/"
+    },
+    "28244": {
+      "disponibile": true,
+      "nome": "[BAT] BATMAN &#8211; LE LEGGENDE DEL CAVALIERE OSCURO &#8211; VOL 1 &#8211; PANINI COMICS",
+      "url": "https://megacomics.eu/product/bat-batman-le-leggende-del-cavaliere-oscuro-vol-1-panini-comics/"
+    },
+    "28242": {
+      "disponibile": true,
+      "nome": "[BAT] BATMAN FLASHPOINT BEYOND &#8211; PANINI COMICS",
+      "url": "https://megacomics.eu/product/bat-batman-flashpoint-beyond-panini-comics/"
+    },
+    "28240": {
+      "disponibile": true,
+      "nome": "[BAT] BATMAN FUGGITIVO &#8211; VOL 2 &#8211; PANINI COMICS",
+      "url": "https://megacomics.eu/product/bat-batman-fuggitivo-vol-2-panini-comics/"
+    },
+    "28238": {
+      "disponibile": true,
+      "nome": "[BAT] BATMAN/DUE FACCE: FACCIA A FACCIA &#8211; PANINI COMICS",
+      "url": "https://megacomics.eu/product/bat-batman-due-facce-faccia-a-faccia-panini-comics/"
     }
   }
 }
