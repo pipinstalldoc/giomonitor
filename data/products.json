@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://megacomics.eu",
-  "updated_at": "2026-12-18T10:26:50+00:00",
+  "updated_at": "2026-12-18T17:42:58+00:00",
   "product_count": 1104,
   "products": [
     {
@@ -1509,7 +1509,7 @@
       "regular_price": "140.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "Booster Box",
         "MAGIC THE GATHERING",
@@ -2514,13 +2514,13 @@
       "id": 25727,
       "name": "DRAGON BALL FUSION – ACCESSORIES SET 02 -VEGITO – ENG",
       "slug": "dragon-ball-fusion-accessories-set-02-vegito-eng",
-      "sku": "",
+      "sku": "1783592884392",
       "url": "https://megacomics.eu/product/dragon-ball-fusion-accessories-set-02-vegito-eng/",
       "current_price": "45.00",
       "regular_price": "45.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "BANDAI",
         "Dragon Ball Fusion",
@@ -5216,15 +5216,15 @@
     },
     {
       "id": 26098,
-      "name": "DRAGON BALL SUPER FUSION WORLD – BOX 24 BOOSTER – REACH THE GOD FB12 – (ENG)",
+      "name": "DRAGON BALL SUPER FUSION WORLD – BOX 24 BOOSTER – REACH THE GOD FB12  (ENG)",
       "slug": "dragon-ball-super-card-game-fusion-world-box-24-booster-fb12-eng",
       "sku": "1783592778618",
       "url": "https://megacomics.eu/product/dragon-ball-super-card-game-fusion-world-box-24-booster-fb12-eng/",
-      "current_price": "130.00",
-      "regular_price": "130.00",
+      "current_price": "140.00",
+      "regular_price": "140.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": false,
+      "in_stock": true,
       "categories": [
         "BANDAI",
         "Booster Box",
@@ -5235,7 +5235,7 @@
       "franchises": [
         "Dragon Ball"
       ],
-      "image": "https://megacomics.eu/wp-content/uploads/2026/06/dragonballfusionworld_24boosterboxfb12_megacomics.jpeg"
+      "image": ""
     },
     {
       "id": 26101,
@@ -15880,7 +15880,7 @@
       "regular_price": "30.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "Booster Box",
         "LORCANA"
@@ -21289,9 +21289,7 @@
         "Mazzi (Deck)",
         "Onepiece"
       ],
-      "tags": [
-        "PREORDINI"
-      ],
+      "tags": [],
       "franchises": [
         "One Piece"
       ],
@@ -21312,9 +21310,7 @@
         "Mazzi (Deck)",
         "Onepiece"
       ],
-      "tags": [
-        "PREORDINI"
-      ],
+      "tags": [],
       "franchises": [
         "One Piece"
       ],
@@ -21609,7 +21605,7 @@
       "regular_price": "20.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "LORCANA",
         "Mazzi (Deck)"
@@ -22294,7 +22290,7 @@
       "regular_price": "290.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "Booster Box",
         "Dragon Ball Fusion",
@@ -22742,7 +22738,7 @@
       "regular_price": "68.50",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "LORCANA",
         "Mazzi (Deck)"
@@ -22879,7 +22875,7 @@
       "regular_price": "50.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "LORCANA",
         "Mazzi (Deck)"
@@ -23031,7 +23027,7 @@
       "regular_price": "150.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "Booster Box",
         "LORCANA"
@@ -23050,7 +23046,7 @@
       "regular_price": "130.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "Booster Box",
         "LORCANA"
