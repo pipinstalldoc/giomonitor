@@ -1,54 +1,43 @@
-
-name: Mega Comics monitor
+name: Mega Comics catalog monitor
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "17 */2 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: megacomics-monitor
+  group: megacomics-catalog-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
-  check:
+  scrape:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 15
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v5
-        with:
-          fetch-depth: 0
+        uses: actions/checkout@v4
 
       - name: Set up Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Installa dipendenze
-        run: |
-          python -m pip install --upgrade pip
-          pip install requests beautifulsoup4
-
-      - name: Esegui monitor
-        run: python monitor.py --once
+      - name: Read catalog and notify Discord
+        run: python scraper.py
         env:
-          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
 
-      - name: Salva stato
+      - name: Save updated catalog to GitHub
         run: |
-          git config user.name "monitor-bot"
-          git config user.email "bot@users.noreply.github.com"
-
-          git add stato.json
-
-          if ! git diff --staged --quiet; then
-            git commit -m "aggiorna stato"
-            git pull --rebase origin HEAD
-            git push
-          else
-            echo "Nessuna modifica allo stato."
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/products.json data/price_history.csv
+          if git diff --cached --quiet; then
+            echo "Nessuna variazione da salvare."
+            exit 0
           fi
+          git commit -m "chore: update Mega Comics catalog [skip ci]"
+          git push
