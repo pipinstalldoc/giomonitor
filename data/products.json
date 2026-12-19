@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://megacomics.eu",
-  "updated_at": "2026-12-19T18:25:00+00:00",
+  "updated_at": "2026-12-19T23:00:27+00:00",
   "product_count": 1104,
   "products": [
     {
@@ -8203,13 +8203,13 @@
       "id": 26441,
       "name": "RONIN – PANINI COMICS",
       "slug": "batman-tre-joker-panini-comics-2",
-      "sku": "",
+      "sku": "1787821622492",
       "url": "https://megacomics.eu/product/batman-tre-joker-panini-comics-2/",
       "current_price": "47.50",
       "regular_price": "50.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "FUMETTI",
         "GRAPHIC NOVEL"
@@ -18411,7 +18411,7 @@
       "regular_price": "140.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "Booster Box",
         "Dragon Ball Fusion"
