@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://megacomics.eu",
-  "updated_at": "2026-12-18T22:03:37+00:00",
+  "updated_at": "2026-12-19T01:17:02+00:00",
   "product_count": 1104,
   "products": [
     {
@@ -18411,7 +18411,7 @@
       "regular_price": "140.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": false,
+      "in_stock": true,
       "categories": [
         "Booster Box",
         "Dragon Ball Fusion"
@@ -22894,7 +22894,7 @@
       "regular_price": "50.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "LORCANA",
         "Mazzi (Deck)"
@@ -22970,7 +22970,7 @@
       "regular_price": "50.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "LORCANA",
         "Mazzi (Deck)"
@@ -22989,7 +22989,7 @@
       "regular_price": "70.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "LORCANA",
         "Mazzi (Deck)"
