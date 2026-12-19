@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://megacomics.eu",
-  "updated_at": "2026-12-19T01:17:02+00:00",
+  "updated_at": "2026-12-19T07:53:22+00:00",
   "product_count": 1104,
   "products": [
     {
@@ -10601,7 +10601,7 @@
       "regular_price": "140.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "BANDAI",
         "Booster Box",
