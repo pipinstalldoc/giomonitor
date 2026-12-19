@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://megacomics.eu",
-  "updated_at": "2026-12-19T14:09:53+00:00",
+  "updated_at": "2026-12-19T18:25:00+00:00",
   "product_count": 1104,
   "products": [
     {
@@ -11092,7 +11092,7 @@
       "regular_price": "29.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "FUMETTI",
         "SUPEREROI"
@@ -14552,7 +14552,7 @@
       "regular_price": "6.50",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "FUMETTI"
       ],
@@ -17724,7 +17724,7 @@
       "regular_price": "9.84",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "FUMETTI",
         "SUPEREROI"
@@ -17739,11 +17739,11 @@
       "slug": "bat-la-dinastia-del-cavaliere-oscuro-batman-2",
       "sku": "O1-L13Y-L2CV",
       "url": "https://megacomics.eu/product/bat-la-dinastia-del-cavaliere-oscuro-batman-2/",
-      "current_price": "11.48",
-      "regular_price": "11.48",
+      "current_price": "14.00",
+      "regular_price": "14.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "FUMETTI",
         "LIBRI",
