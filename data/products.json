@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://megacomics.eu",
-  "updated_at": "2026-12-20T12:14:39+00:00",
+  "updated_at": "2026-12-20T17:21:36+00:00",
   "product_count": 1104,
   "products": [
     {
@@ -5220,11 +5220,11 @@
       "slug": "dragon-ball-super-card-game-fusion-world-box-24-booster-fb12-eng",
       "sku": "1783592778618",
       "url": "https://megacomics.eu/product/dragon-ball-super-card-game-fusion-world-box-24-booster-fb12-eng/",
-      "current_price": "140.00",
-      "regular_price": "140.00",
+      "current_price": "150.00",
+      "regular_price": "150.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": false,
+      "in_stock": true,
       "categories": [
         "BANDAI",
         "Booster Box",
@@ -7050,7 +7050,7 @@
       "regular_price": "170.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": false,
+      "in_stock": true,
       "categories": [
         "Altri Prodotti Pokémon",
         "Booster Box",
@@ -10601,7 +10601,7 @@
       "regular_price": "140.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": false,
+      "in_stock": true,
       "categories": [
         "BANDAI",
         "Booster Box",
@@ -11574,7 +11574,7 @@
     },
     {
       "id": 26884,
-      "name": "CYBERPUNK TCG – WELCOME TO NIGHT CITY – 36 BOOSTER BOX – (ENG)",
+      "name": "CYBERPUNK TCG – WELCOME TO NIGHT CITY BETA- 36 BOOSTER BOX – (ENG)",
       "slug": "cyberpunk-tcg-welcome-to-night-city-36-booster-box-eng",
       "sku": "1789462705431-4",
       "url": "https://megacomics.eu/product/cyberpunk-tcg-welcome-to-night-city-36-booster-box-eng/",
@@ -18411,7 +18411,7 @@
       "regular_price": "140.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": false,
+      "in_stock": true,
       "categories": [
         "Booster Box",
         "Dragon Ball Fusion"
@@ -21542,7 +21542,7 @@
       "regular_price": "120.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "Booster Box",
         "LORCANA"
