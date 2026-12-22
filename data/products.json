@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "https://megacomics.eu",
-  "updated_at": "2026-12-22T08:52:46+00:00",
-  "product_count": 1104,
+  "updated_at": "2026-12-22T17:33:37+00:00",
+  "product_count": 1120,
   "products": [
     {
       "id": 24398,
@@ -1216,7 +1216,7 @@
       "regular_price": "39.90",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "POKEMON",
         "Pokemon Collezioni",
@@ -5224,7 +5224,7 @@
       "regular_price": "150.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "BANDAI",
         "Booster Box",
@@ -7849,7 +7849,7 @@
       "regular_price": "96.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "FUMETTI",
         "SUPEREROI"
@@ -7877,7 +7877,7 @@
       "regular_price": "94.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "FUMETTI",
         "SUPEREROI"
@@ -9917,7 +9917,7 @@
       "regular_price": "144.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "BANDAI",
         "Booster Box",
@@ -21093,7 +21093,7 @@
       "regular_price": "29.90",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "POKEMON",
         "Pokemon Collezioni"
@@ -22662,7 +22662,7 @@
       "regular_price": "43.50",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "LORCANA",
         "Mazzi (Deck)"
@@ -22719,7 +22719,7 @@
       "regular_price": "43.50",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "LORCANA",
         "Mazzi (Deck)"
@@ -22951,7 +22951,7 @@
       "regular_price": "50.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "LORCANA",
         "Mazzi (Deck)"
@@ -23027,7 +23027,7 @@
       "regular_price": "150.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "Booster Box",
         "LORCANA"
@@ -23182,6 +23182,361 @@
       "tags": [],
       "franchises": [],
       "image": "https://megacomics.eu/wp-content/uploads/2026/12/39139404.jpeg"
+    },
+    {
+      "id": 29038,
+      "name": "PALWORLD – TRIAL DECK ETERNAL ASCENT BUNDLE – BLU/VIOLE E ROSSO/VERDE – (ENG)",
+      "slug": "palworld-trial-deck-eternal-ascent-bundle-blu-viole-e-rosso-verde-eng",
+      "sku": "1797932449897-173",
+      "url": "https://megacomics.eu/product/palworld-trial-deck-eternal-ascent-bundle-blu-viole-e-rosso-verde-eng/",
+      "current_price": "49.00",
+      "regular_price": "49.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "ALTRI TCG",
+        "Palworld",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39182287.jpeg"
+    },
+    {
+      "id": 29040,
+      "name": "PALWORLD – PROMO NOEL – TRIAL DECK ETERNAL ASCENT BUNDLE + SLEEVES RELAXAURUS",
+      "slug": "palworld-promo-noel-trial-deck-eternal-ascent-bundle-sleeves-relaxaurus",
+      "sku": "1797932449897-173-897-903",
+      "url": "https://megacomics.eu/product/palworld-promo-noel-trial-deck-eternal-ascent-bundle-sleeves-relaxaurus/",
+      "current_price": "59.00",
+      "regular_price": "76.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "ALTRI TCG",
+        "Palworld",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39182332.jpeg"
+    },
+    {
+      "id": 29042,
+      "name": "PALWORLD – PROMO NOEL – TRIAL DECK ETERNAL ASCENT BUNDLE + SLEEVES PETALLIA",
+      "slug": "palworld-promo-noel-trial-deck-eternal-ascent-bundle-sleeves-petallia",
+      "sku": "1797932449897-173-897-903-751",
+      "url": "https://megacomics.eu/product/palworld-promo-noel-trial-deck-eternal-ascent-bundle-sleeves-petallia/",
+      "current_price": "59.00",
+      "regular_price": "76.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "ALTRI TCG",
+        "Palworld",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39182334.jpeg"
+    },
+    {
+      "id": 29044,
+      "name": "PALWORLD – PROMO NOEL – TRIAL DECK ETERNAL ASCENT BUNDLE + SLEEVES SHADOWBEAK",
+      "slug": "palworld-promo-noel-trial-deck-eternal-ascent-bundle-sleeves-shadowbeak",
+      "sku": "1797932449897-173-897-903-751-603",
+      "url": "https://megacomics.eu/product/palworld-promo-noel-trial-deck-eternal-ascent-bundle-sleeves-shadowbeak/",
+      "current_price": "59.00",
+      "regular_price": "76.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "ALTRI TCG",
+        "Palworld",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39182356.jpeg"
+    },
+    {
+      "id": 29046,
+      "name": "PALWORLD – PROMO NOEL – TRIAL DECK ETERNAL ASCENT BUNDLE + SLEEVES GRIZZBOLT",
+      "slug": "palworld-promo-noel-trial-deck-eternal-ascent-bundle-sleeves-grizzbolt",
+      "sku": "1797932449897-173-897",
+      "url": "https://megacomics.eu/product/palworld-promo-noel-trial-deck-eternal-ascent-bundle-sleeves-grizzbolt/",
+      "current_price": "59.00",
+      "regular_price": "76.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "ALTRI TCG",
+        "Palworld",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39182329.jpeg"
+    },
+    {
+      "id": 29048,
+      "name": "ONE PIECE – PROMO NOEL – ILLUSTRATION BOX IB-09 + SLEEVES – (ENG)",
+      "slug": "one-piece-promo-noel-illustration-box-ib-09-sleeves-eng",
+      "sku": "1797935428552-102",
+      "url": "https://megacomics.eu/product/one-piece-promo-noel-illustration-box-ib-09-sleeves-eng/",
+      "current_price": "34.00",
+      "regular_price": "40.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "Accessori",
+        "Onepiece",
+        "Set",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "One Piece"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39182392.jpeg"
+    },
+    {
+      "id": 29050,
+      "name": "ONE PIECE – PROMO NOEL – ILLUSTRATION BOX IB-10 + SLEEVES – (ENG)",
+      "slug": "one-piece-promo-noel-illustration-box-ib-10-sleeves-eng",
+      "sku": "1797935428552-102-593",
+      "url": "https://megacomics.eu/product/one-piece-promo-noel-illustration-box-ib-10-sleeves-eng/",
+      "current_price": "34.00",
+      "regular_price": "40.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "Accessori",
+        "Onepiece",
+        "Set",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "One Piece"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39182394.jpeg"
+    },
+    {
+      "id": 29054,
+      "name": "ONE PIECE – PROMO NOEL – ILLUSTRATION BOX BUNDLE IB-10/IB-09 + PLAYMAT",
+      "slug": "one-piece-promo-noel-illustration-box-bundle-ib-10-ib-09-playmat",
+      "sku": "1797935428552-102-593-552",
+      "url": "https://megacomics.eu/product/one-piece-promo-noel-illustration-box-bundle-ib-10-ib-09-playmat/",
+      "current_price": "99.00",
+      "regular_price": "125.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "Accessori",
+        "Onepiece",
+        "Set",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "One Piece"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39182411.jpeg"
+    },
+    {
+      "id": 29058,
+      "name": "ONE PIECE – PROMO NOEL – STARTER DECK BUNSDLE ST37/ST38 + PLAYMAT E STORAGE BOX",
+      "slug": "one-piece-promo-noel-starter-deck-bunsdle-st37-st38-playmat-e-storage-box",
+      "sku": "1797937789108-230",
+      "url": "https://megacomics.eu/product/one-piece-promo-noel-starter-deck-bunsdle-st37-st38-playmat-e-storage-box/",
+      "current_price": "99.00",
+      "regular_price": "105.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "Accessori",
+        "Mazzi (Deck)",
+        "Onepiece",
+        "Set",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "One Piece"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39189905.jpeg"
+    },
+    {
+      "id": 29060,
+      "name": "ONE PIECE – PROMO NOEL – STARTER DECK BUNSDLE ST37/ST38 + SPECIAL GOODS SET",
+      "slug": "one-piece-promo-noel-starter-deck-bunsdle-st37-st38-special-goods-set",
+      "sku": "1797937789108-230-226",
+      "url": "https://megacomics.eu/product/one-piece-promo-noel-starter-deck-bunsdle-st37-st38-special-goods-set/",
+      "current_price": "99.00",
+      "regular_price": "105.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "Accessori",
+        "Mazzi (Deck)",
+        "Onepiece",
+        "Set",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "One Piece"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39191777.jpeg"
+    },
+    {
+      "id": 29064,
+      "name": "ONE PIECE – PROMO NOEL – STARTER DECK ST30 + SLEEVE PACK – (ENG)",
+      "slug": "one-piece-promo-noel-starter-deck-st30-sleeve-pack-eng",
+      "sku": "1797939571222-602",
+      "url": "https://megacomics.eu/product/one-piece-promo-noel-starter-deck-st30-sleeve-pack-eng/",
+      "current_price": "29.00",
+      "regular_price": "40.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "Accessori",
+        "Mazzi (Deck)",
+        "Onepiece",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "One Piece"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39198380.jpeg"
+    },
+    {
+      "id": 29066,
+      "name": "ONE PIECE – PROMO NOEL – STARTER DECK ST33 + SLEEVE PACK – (ENG)",
+      "slug": "one-piece-promo-noel-starter-deck-st33-sleeve-pack-eng",
+      "sku": "1797939571222-602-366",
+      "url": "https://megacomics.eu/product/one-piece-promo-noel-starter-deck-st33-sleeve-pack-eng/",
+      "current_price": "24.00",
+      "regular_price": "30.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "Accessori",
+        "Mazzi (Deck)",
+        "Onepiece",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "One Piece"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39198388.jpeg"
+    },
+    {
+      "id": 29068,
+      "name": "ONE PIECE – PROMO NOEL – STARTER DECK ST22 + SLEEVE PACK – (ENG)",
+      "slug": "one-piece-promo-noel-starter-deck-st22-sleeve-pack-eng",
+      "sku": "1797939571222-602-366-456",
+      "url": "https://megacomics.eu/product/one-piece-promo-noel-starter-deck-st22-sleeve-pack-eng/",
+      "current_price": "24.00",
+      "regular_price": "30.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "Accessori",
+        "Mazzi (Deck)",
+        "Onepiece",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "One Piece"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39198397.jpeg"
+    },
+    {
+      "id": 29070,
+      "name": "ONE PIECE – PROMO NOEL – STARTER DECK ST36 + SLEEVE PACK – (ENG)",
+      "slug": "one-piece-promo-noel-starter-deck-st36-sleeve-pack-eng",
+      "sku": "1797939571222-602-366-456-375",
+      "url": "https://megacomics.eu/product/one-piece-promo-noel-starter-deck-st36-sleeve-pack-eng/",
+      "current_price": "24.00",
+      "regular_price": "30.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "Accessori",
+        "Mazzi (Deck)",
+        "Onepiece",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "One Piece"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39198415.jpeg"
+    },
+    {
+      "id": 29072,
+      "name": "ONE PIECE – PROMO NOEL – STARTER DECK ST14 + SLEEVE PACK – (ENG)",
+      "slug": "one-piece-promo-noel-starter-deck-st14-sleeve-pack-eng",
+      "sku": "1797939571222-602-366-456-375-802",
+      "url": "https://megacomics.eu/product/one-piece-promo-noel-starter-deck-st14-sleeve-pack-eng/",
+      "current_price": "24.00",
+      "regular_price": "30.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "Accessori",
+        "Mazzi (Deck)",
+        "Onepiece",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "One Piece"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39198420.jpeg"
+    },
+    {
+      "id": 29074,
+      "name": "ONE PIECE – PROMO NOEL – STARTER DECK ST35 + SLEEVE PACK – (ENG)",
+      "slug": "one-piece-promo-noel-starter-deck-st35-sleeve-pack-eng",
+      "sku": "1797939571222-602-366-456-375-802-969",
+      "url": "https://megacomics.eu/product/one-piece-promo-noel-starter-deck-st35-sleeve-pack-eng/",
+      "current_price": "24.00",
+      "regular_price": "30.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "Accessori",
+        "Mazzi (Deck)",
+        "Onepiece",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "One Piece"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39198439.jpeg"
     }
   ]
 }
