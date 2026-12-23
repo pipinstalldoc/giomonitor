@@ -19,3 +19,5 @@ observed_at,event,product_id,name,url,franchises,currency,old_current_price,new_
 2026-12-22T17:34:05+00:00,new_product,29070,ONE PIECE – PROMO NOEL – STARTER DECK ST36 + SLEEVE PACK – (ENG),https://megacomics.eu/product/one-piece-promo-noel-starter-deck-st36-sleeve-pack-eng/,One Piece,EUR,,24.00,,30.00
 2026-12-22T17:34:05+00:00,new_product,29072,ONE PIECE – PROMO NOEL – STARTER DECK ST14 + SLEEVE PACK – (ENG),https://megacomics.eu/product/one-piece-promo-noel-starter-deck-st14-sleeve-pack-eng/,One Piece,EUR,,24.00,,30.00
 2026-12-22T17:34:05+00:00,new_product,29074,ONE PIECE – PROMO NOEL – STARTER DECK ST35 + SLEEVE PACK – (ENG),https://megacomics.eu/product/one-piece-promo-noel-starter-deck-st35-sleeve-pack-eng/,One Piece,EUR,,24.00,,30.00
+2026-12-23T19:58:17+00:00,price_change,26687,ONE PIECE – BOX 24 BOOSTER (OP17) – THE WORLD’S STRONGEST WARRIORS – (ENG),https://megacomics.eu/product/one-piece-box-24-booster-op17-the-worlds-strongest-warriors-eng/,One Piece,EUR,144.00,160.00,144.00,160.00
+2026-12-23T19:58:17+00:00,price_change,27178,TAKEMITSU SAMURAI – BOX – J-POP,https://megacomics.eu/product/takemitsu-samurai-box-j-pop/,,EUR,60.80,64.00,64.00,64.00

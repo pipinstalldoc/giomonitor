@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://megacomics.eu",
-  "updated_at": "2026-12-23T13:47:17+00:00",
+  "updated_at": "2026-12-23T19:57:49+00:00",
   "product_count": 1120,
   "products": [
     {
@@ -1774,7 +1774,7 @@
       "regular_price": "34.90",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "POKEMON",
         "Pokemon Collezioni",
@@ -1796,7 +1796,7 @@
       "regular_price": "35.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "POKEMON",
         "Pokemon Collezioni",
@@ -5480,13 +5480,13 @@
       "id": 26129,
       "name": "ABSOLUTE CAVALIERE OSCURO- PANINI COMICS",
       "slug": "absolute-cavaliere-oscuro-panini-comics",
-      "sku": "",
+      "sku": "1783592770315",
       "url": "https://megacomics.eu/product/absolute-cavaliere-oscuro-panini-comics/",
       "current_price": "61.75",
       "regular_price": "65.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "FUMETTI",
         "SUPEREROI"
@@ -8789,7 +8789,7 @@
       "regular_price": "160.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": false,
+      "in_stock": true,
       "categories": [
         "Booster Box",
         "MAGIC THE GATHERING",
@@ -9913,11 +9913,11 @@
       "slug": "one-piece-box-24-booster-op17-the-worlds-strongest-warriors-eng",
       "sku": "1787821561722",
       "url": "https://megacomics.eu/product/one-piece-box-24-booster-op17-the-worlds-strongest-warriors-eng/",
-      "current_price": "144.00",
-      "regular_price": "144.00",
+      "current_price": "160.00",
+      "regular_price": "160.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": false,
+      "in_stock": true,
       "categories": [
         "BANDAI",
         "Booster Box",
@@ -10601,7 +10601,7 @@
       "regular_price": "140.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "BANDAI",
         "Booster Box",
@@ -13514,11 +13514,11 @@
       "slug": "takemitsu-samurai-box-j-pop",
       "sku": "1790679157938-850",
       "url": "https://megacomics.eu/product/takemitsu-samurai-box-j-pop/",
-      "current_price": "60.80",
+      "current_price": "64.00",
       "regular_price": "64.00",
       "currency": "EUR",
-      "on_sale": true,
-      "in_stock": true,
+      "on_sale": false,
+      "in_stock": false,
       "categories": [
         "MANGA"
       ],
@@ -20598,7 +20598,7 @@
       "regular_price": "150.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": false,
+      "in_stock": true,
       "categories": [
         "Booster Box",
         "Onepiece"
@@ -22168,7 +22168,7 @@
       "regular_price": "25.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "ALTRI TCG",
         "TRADING CARD GAME"
@@ -22189,7 +22189,7 @@
       "regular_price": "25.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "ALTRI TCG",
         "TRADING CARD GAME"
@@ -22210,7 +22210,7 @@
       "regular_price": "25.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "ALTRI TCG",
         "TRADING CARD GAME"
