@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "https://megacomics.eu",
-  "updated_at": "2026-12-24T08:51:14+00:00",
-  "product_count": 1120,
+  "updated_at": "2026-12-24T17:16:20+00:00",
+  "product_count": 1135,
   "products": [
     {
       "id": 24398,
@@ -20467,7 +20467,7 @@
       "regular_price": "45.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "MANGA"
       ],
@@ -23537,6 +23537,339 @@
         "One Piece"
       ],
       "image": "https://megacomics.eu/wp-content/uploads/2026/12/39198439.jpeg"
+    },
+    {
+      "id": 29094,
+      "name": "MAGIC THE GATHERING – PROMO NOEL – PLAYMAT REALITY FRACTURE + AJANI DECK SLEEVES",
+      "slug": "magic-the-gathering-promo-noel-playmat-reality-fracture-ajani-deck-sleeves",
+      "sku": "1798104142629-527",
+      "url": "https://megacomics.eu/product/magic-the-gathering-promo-noel-playmat-reality-fracture-ajani-deck-sleeves/",
+      "current_price": "29.00",
+      "regular_price": "35.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "Accessori",
+        "MAGIC THE GATHERING",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39211804.jpeg"
+    },
+    {
+      "id": 29096,
+      "name": "GUNDAM CARD GAME – PROMO NOEL – OFFICIAL PALYMAT + CARD CASE + 2 BOOSTER PACKS",
+      "slug": "gundam-card-game-promo-noel-official-palymat-card-case-2-booster-packs",
+      "sku": "1798105818095-299",
+      "url": "https://megacomics.eu/product/gundam-card-game-promo-noel-official-palymat-card-case-2-booster-packs/",
+      "current_price": "89.00",
+      "regular_price": "105.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "Gundam",
+        "Set",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39211815.jpeg"
+    },
+    {
+      "id": 29100,
+      "name": "GUNDAM CARD GAME – PROMO NOEL – OFFICIAL CARD CASE + 1 BOOSTER PACK + SLEEVE",
+      "slug": "gundam-card-game-promo-noel-official-card-case-1-booster-pack-sleeve",
+      "sku": "1798105818095-299-909",
+      "url": "https://megacomics.eu/product/gundam-card-game-promo-noel-official-card-case-1-booster-pack-sleeve/",
+      "current_price": "24.00",
+      "regular_price": "30.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "Gundam",
+        "Set",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39211839.jpeg"
+    },
+    {
+      "id": 29102,
+      "name": "GUNDAM CARD GAME – PROMO NOEL – OFFICIAL CARD CASE + 1 BOOSTER PACK + SLEEVE",
+      "slug": "gundam-card-game-promo-noel-official-card-case-1-booster-pack-sleeve-2",
+      "sku": "1798105818095-299-909-801",
+      "url": "https://megacomics.eu/product/gundam-card-game-promo-noel-official-card-case-1-booster-pack-sleeve-2/",
+      "current_price": "24.00",
+      "regular_price": "30.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "Gundam",
+        "Set",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39211842.jpeg"
+    },
+    {
+      "id": 29104,
+      "name": "POKEMON – PROMO NOEL – COLLEZIONI PREMIUM MEGA ZYGARDE EX + POKEBALL",
+      "slug": "pokemon-romo-noel-collezioni-premium-mega-zygarde-ex-pokeball",
+      "sku": "1798107943079-865",
+      "url": "https://megacomics.eu/product/pokemon-romo-noel-collezioni-premium-mega-zygarde-ex-pokeball/",
+      "current_price": "49.00",
+      "regular_price": "70.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "POKEMON",
+        "Pokemon Collezioni",
+        "Tin da collezione",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "Pokémon"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39211895.jpeg"
+    },
+    {
+      "id": 29106,
+      "name": "POKEMON – PROMO NOEL – COLLEZIONI PREMIUM MEGA GRANINJA EX + POKEBALL",
+      "slug": "pokemon-romo-noel-collezioni-premium-mega-graninja-ex-pokeball",
+      "sku": "1798107943079-865-458",
+      "url": "https://megacomics.eu/product/pokemon-romo-noel-collezioni-premium-mega-graninja-ex-pokeball/",
+      "current_price": "49.00",
+      "regular_price": "70.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "POKEMON",
+        "Pokemon Collezioni",
+        "Tin da collezione",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "Pokémon"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39211897.jpeg"
+    },
+    {
+      "id": 29108,
+      "name": "POKEMON – PROMO NOEL – COLLEZIONI CON STATUINA MEGA LUCARIO EX + POKEBALL",
+      "slug": "pokemon-romo-noel-collezioni-con-statuina-mega-lucario-ex-pokeball",
+      "sku": "1798107943079-865-458-727",
+      "url": "https://megacomics.eu/product/pokemon-romo-noel-collezioni-con-statuina-mega-lucario-ex-pokeball/",
+      "current_price": "49.00",
+      "regular_price": "60.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "POKEMON",
+        "Pokemon Collezioni",
+        "Tin da collezione",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "Pokémon"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39211899.jpeg"
+    },
+    {
+      "id": 29110,
+      "name": "POKEMON – PROMO NOEL – 36 BOOSTER BOX BUIO PESTO + MAZZO CAMPIONATI SAKUYA OTA",
+      "slug": "pokemon-promo-noel-36-booster-box-buio-pesto-mazzo-campionati-sakuya-ota",
+      "sku": "1798107943079-865-458-727-892-978",
+      "url": "https://megacomics.eu/product/pokemon-promo-noel-36-booster-box-buio-pesto-mazzo-campionati-sakuya-ota/",
+      "current_price": "169.00",
+      "regular_price": "169.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "POKEMON",
+        "Pokemon Collezioni",
+        "Tin da collezione",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "Pokémon"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39211955.jpeg"
+    },
+    {
+      "id": 29112,
+      "name": "POKEMON – PROMO NOEL – 36 BOOSTER BOX CAOS NASCENTE + MAZZO CAMPIONATI PULT BOMB",
+      "slug": "pokemon-promo-noel-36-booster-box-caos-nascente-mazzo-campionati-pult-bomb",
+      "sku": "1798107943079-865-458-727-892-978-146",
+      "url": "https://megacomics.eu/product/pokemon-promo-noel-36-booster-box-caos-nascente-mazzo-campionati-pult-bomb/",
+      "current_price": "169.00",
+      "regular_price": "169.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "POKEMON",
+        "Pokemon Collezioni",
+        "Tin da collezione",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "Pokémon"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39211966.jpeg"
+    },
+    {
+      "id": 29114,
+      "name": "POKEMON- PROMO NOEL -36 BOOSTER BOX DOMINIO DELTA +MAZZO CAMPIONATI JESSE PARKER",
+      "slug": "pokemon-promo-noel-36-booster-box-dominio-delta-mazzo-campionati-jesse-parker",
+      "sku": "1798107943079-865-458-727-892-978-146-874",
+      "url": "https://megacomics.eu/product/pokemon-promo-noel-36-booster-box-dominio-delta-mazzo-campionati-jesse-parker/",
+      "current_price": "169.00",
+      "regular_price": "169.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "POKEMON",
+        "Pokemon Collezioni",
+        "Tin da collezione",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "Pokémon"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39211973.jpeg"
+    },
+    {
+      "id": 29116,
+      "name": "POKEMON – PROMO NOEL – 3 KIT DI PRERELEASE SFIDA STRATEGICA",
+      "slug": "pokemon-promo-noel-3-kit-di-prerelease-sfida-strategica",
+      "sku": "1798107943079-865-458-727-892-978-146-874-980",
+      "url": "https://megacomics.eu/product/pokemon-promo-noel-3-kit-di-prerelease-sfida-strategica/",
+      "current_price": "59.00",
+      "regular_price": "80.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "POKEMON",
+        "Pokemon Collezioni",
+        "Tin da collezione",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "Pokémon"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39212060.jpeg"
+    },
+    {
+      "id": 29118,
+      "name": "POKEMON – PROMO NOEL – 2 KIT PRERELEASE SFIDA STRATEGICA + BLISTER CAOS NASCENTE",
+      "slug": "pokemon-promo-noel-2-kit-prerelease-sfida-strategica-blister-caos-nascente",
+      "sku": "1798107943079-865-458-727-892-978-146-874-980-815",
+      "url": "https://megacomics.eu/product/pokemon-promo-noel-2-kit-prerelease-sfida-strategica-blister-caos-nascente/",
+      "current_price": "45.00",
+      "regular_price": "74.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "POKEMON",
+        "Pokemon Collezioni",
+        "Tin da collezione",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "Pokémon"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39212077.jpeg"
+    },
+    {
+      "id": 29120,
+      "name": "POKEMON – PROMO NOEL – KIT PRERELEASE+ BLISTER + COLLEZIONE SPECIALISTA DI MAZZI",
+      "slug": "pokemon-promo-noel-kit-prerelease-blister-collezione-specialista-di-mazzi",
+      "sku": "1798107943079-865-458-727-892-978-146-874-980-815-181",
+      "url": "https://megacomics.eu/product/pokemon-promo-noel-kit-prerelease-blister-collezione-specialista-di-mazzi/",
+      "current_price": "45.00",
+      "regular_price": "53.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "POKEMON",
+        "Pokemon Collezioni",
+        "Tin da collezione",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "Pokémon"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39212124.jpeg"
+    },
+    {
+      "id": 29122,
+      "name": "POKEMON- PROMO NOEL – 2 CONFEZIONI BUSTE BUIO PESTO/DOMINIO DELTA + DECK BOX",
+      "slug": "pokemon-promo-noel-kit-prerelease-blister-collezione-specialista-di-mazzi-2",
+      "sku": "1798107943079-865-458-727-892-978-146-874-980-815-181-275",
+      "url": "https://megacomics.eu/product/pokemon-promo-noel-kit-prerelease-blister-collezione-specialista-di-mazzi-2/",
+      "current_price": "59.00",
+      "regular_price": "79.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "POKEMON",
+        "Pokemon Collezioni",
+        "Tin da collezione",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "Pokémon"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/pokemon_promoconfezionebustedeckbox_megacomics.jpeg"
+    },
+    {
+      "id": 29124,
+      "name": "POKEMON- PROMO NOEL – SET ALLENATORE EQUILIBRIO PERFETTO + KIT PRERELEASE",
+      "slug": "pokemon-promo-noel-set-allenatore-equilibrio-perfetto-kit-prerelease",
+      "sku": "1798107943079-865-458-727-892-978-146-874-980-815-181-275-872",
+      "url": "https://megacomics.eu/product/pokemon-promo-noel-set-allenatore-equilibrio-perfetto-kit-prerelease/",
+      "current_price": "69.00",
+      "regular_price": "80.00",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "POKEMON",
+        "Pokemon Collezioni",
+        "Tin da collezione",
+        "TRADING CARD GAME"
+      ],
+      "tags": [],
+      "franchises": [
+        "Pokémon"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39212170.jpeg"
     }
   ]
 }
