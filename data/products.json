@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://megacomics.eu",
-  "updated_at": "2026-12-28T06:29:24+00:00",
+  "updated_at": "2026-12-28T19:00:00+00:00",
   "product_count": 1135,
   "products": [
     {
@@ -11905,7 +11905,7 @@
       "regular_price": "35.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "RIFTBOUND",
         "TRADING CARD GAME"
@@ -16673,7 +16673,7 @@
       "regular_price": "5.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "FUMETTI",
         "GRAPHIC NOVEL"
@@ -18390,7 +18390,7 @@
       "regular_price": "160.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "Booster Box",
         "Onepiece"
@@ -20467,7 +20467,7 @@
       "regular_price": "45.00",
       "currency": "EUR",
       "on_sale": true,
-      "in_stock": false,
+      "in_stock": true,
       "categories": [
         "MANGA"
       ],
