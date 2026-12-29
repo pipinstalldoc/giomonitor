@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://megacomics.eu",
-  "updated_at": "2026-12-28T19:00:00+00:00",
+  "updated_at": "2026-12-29T02:57:45+00:00",
   "product_count": 1135,
   "products": [
     {
@@ -23832,9 +23832,9 @@
       "sku": "1798107943079-865-458-727-892-978-146-874-980-815-181-275",
       "url": "https://megacomics.eu/product/pokemon-promo-noel-kit-prerelease-blister-collezione-specialista-di-mazzi-2/",
       "current_price": "59.00",
-      "regular_price": "79.00",
+      "regular_price": "59.00",
       "currency": "EUR",
-      "on_sale": true,
+      "on_sale": false,
       "in_stock": true,
       "categories": [
         "POKEMON",
@@ -23846,7 +23846,7 @@
       "franchises": [
         "Pokémon"
       ],
-      "image": "https://megacomics.eu/wp-content/uploads/2026/12/pokemon_promoconfezionebustedeckbox_megacomics.jpeg"
+      "image": ""
     },
     {
       "id": 29124,
