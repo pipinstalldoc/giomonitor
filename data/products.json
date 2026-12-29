@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://megacomics.eu",
-  "updated_at": "2026-12-29T12:31:39+00:00",
+  "updated_at": "2026-12-29T21:12:35+00:00",
   "product_count": 1165,
   "products": [
     {
@@ -14147,7 +14147,7 @@
       "regular_price": "60.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "Booster Box",
         "MAGIC THE GATHERING"
@@ -20213,7 +20213,7 @@
       "regular_price": "5.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "VINTAGE"
       ],
