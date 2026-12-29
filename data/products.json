@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "https://megacomics.eu",
-  "updated_at": "2026-12-29T02:57:45+00:00",
-  "product_count": 1135,
+  "updated_at": "2026-12-29T12:31:39+00:00",
+  "product_count": 1165,
   "products": [
     {
       "id": 24398,
@@ -19961,7 +19961,7 @@
       "regular_price": "5.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "VINTAGE"
       ],
@@ -20344,7 +20344,7 @@
         "VINTAGE"
       ],
       "tags": [
-        "TCG (Trading Card Game)"
+        "LIBRI VINTAGE"
       ],
       "franchises": [],
       "image": "https://megacomics.eu/wp-content/uploads/2026/11/38689412.jpeg"
@@ -23870,6 +23870,576 @@
         "Pokémon"
       ],
       "image": "https://megacomics.eu/wp-content/uploads/2026/12/39212170.jpeg"
+    },
+    {
+      "id": 29129,
+      "name": "[G245] UNA CASA DI BAMBOLA – PEER GYNT – HENRIK IBSEN – FRATELLI MELITA ED. 1992",
+      "slug": "g245-una-casa-di-bambola-peer-gynt-henrik-ibsen-fratelli-melita-ed-1992",
+      "sku": "1798535969603-344",
+      "url": "https://megacomics.eu/product/g245-una-casa-di-bambola-peer-gynt-henrik-ibsen-fratelli-melita-ed-1992/",
+      "current_price": "4.00",
+      "regular_price": "4.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226724.jpeg"
+    },
+    {
+      "id": 29133,
+      "name": "[G245] UNICA PERSONA MISTICA – ADRIANO CERVIA – ED. MONDO MIGLIORE",
+      "slug": "g245-unica-persona-mistica-adriano-cervia-ed-mondo-migliore",
+      "sku": "ME-VRK5-G4C6",
+      "url": "https://megacomics.eu/product/g245-unica-persona-mistica-adriano-cervia-ed-mondo-migliore/",
+      "current_price": "10.00",
+      "regular_price": "10.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI"
+      ],
+      "tags": [
+        "LIBRI VINTAGE"
+      ],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/37269897.jpeg"
+    },
+    {
+      "id": 29137,
+      "name": "[G245] ESISTE L’AL DI LA – LINO SARDOS ALBERTINI – LUIGI REVERDITO ED.",
+      "slug": "g245-esiste-lal-di-la-lino-sardos-albertini-luigi-reverdito-ed",
+      "sku": "2D-KYZW-K4HU",
+      "url": "https://megacomics.eu/product/g245-esiste-lal-di-la-lino-sardos-albertini-luigi-reverdito-ed/",
+      "current_price": "10.00",
+      "regular_price": "10.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/37263384.jpeg"
+    },
+    {
+      "id": 29140,
+      "name": "[G245] NON AVER PAURA! PENSIERI PER LA VITA – GIOVANNI PAOLO II – ARMENIA",
+      "slug": "g245-non-aver-paura-pensieri-per-la-vita-giovanni-paolo-ii-armenia",
+      "sku": "1798537008044-120",
+      "url": "https://megacomics.eu/product/g245-non-aver-paura-pensieri-per-la-vita-giovanni-paolo-ii-armenia/",
+      "current_price": "4.00",
+      "regular_price": "4.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226735.jpeg"
+    },
+    {
+      "id": 29142,
+      "name": "[G245] APRITE I VOSTRI CUORI – GIOVANNI PAOLO II – ARMENIA",
+      "slug": "g245-aprite-i-vostri-cuori-giovanni-paolo-ii-armenia",
+      "sku": "1798537008044-120-101",
+      "url": "https://megacomics.eu/product/g245-aprite-i-vostri-cuori-giovanni-paolo-ii-armenia/",
+      "current_price": "4.00",
+      "regular_price": "4.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226738.jpeg"
+    },
+    {
+      "id": 29144,
+      "name": "[G245] PADRE PIO VITA MISTERI MIRACOLI – ED. NEW CARDS",
+      "slug": "g245-padre-pio-vita-misteri-miracoli-ed-new-cards",
+      "sku": "59-TMM3-78H2",
+      "url": "https://megacomics.eu/product/g245-padre-pio-vita-misteri-miracoli-ed-new-cards/",
+      "current_price": "15.00",
+      "regular_price": "15.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226740.jpeg"
+    },
+    {
+      "id": 29146,
+      "name": "[G245] UN UOMO DI DIO MAGIATO DA TUTTI – P. ALBERTO PIERANGIOLI C.P. – ED. ECO",
+      "slug": "g245-un-uomo-di-dio-magiato-da-tutti-p-alberto-pierangioli-c-p-ed-eco",
+      "sku": "1798538209690-571",
+      "url": "https://megacomics.eu/product/g245-un-uomo-di-dio-magiato-da-tutti-p-alberto-pierangioli-c-p-ed-eco/",
+      "current_price": "3.00",
+      "regular_price": "3.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226744.jpeg"
+    },
+    {
+      "id": 29149,
+      "name": "[G245]PRIMA IMPARATE AD AMARE POI PREGATE – VOL. 5 SECONDA PARTE – LUGLIO 1998",
+      "slug": "g245prima-imparate-ad-amare-poi-pregate-vol-5-seconda-parte-luglio-1998",
+      "sku": "5Q-KEEB-ONDP",
+      "url": "https://megacomics.eu/product/g245prima-imparate-ad-amare-poi-pregate-vol-5-seconda-parte-luglio-1998/",
+      "current_price": "12.00",
+      "regular_price": "12.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/37198651.jpeg"
+    },
+    {
+      "id": 29151,
+      "name": "[G245] MANDAMI IL TUO ANGELO CUSTODE – P. ALESSIO PARENTE – ED. P. PIO DA PIETRA",
+      "slug": "g245-mandami-il-tuo-angelo-custode-p-alessio-parente-ed-p-pio-da-pietra",
+      "sku": "1798538856660-539",
+      "url": "https://megacomics.eu/product/g245-mandami-il-tuo-angelo-custode-p-alessio-parente-ed-p-pio-da-pietra/",
+      "current_price": "4.00",
+      "regular_price": "4.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226815.jpeg"
+    },
+    {
+      "id": 29153,
+      "name": "[G245] NELLE MANI DI DIO – ANGELO COMASTRI – SAN PAOLO ED.",
+      "slug": "g245-nelle-mani-di-dio-angelo-comastri-san-paolo-ed",
+      "sku": "GN-BHT4-W6ZE",
+      "url": "https://megacomics.eu/product/g245-nelle-mani-di-dio-angelo-comastri-san-paolo-ed/",
+      "current_price": "13.90",
+      "regular_price": "13.90",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/37263026.jpeg"
+    },
+    {
+      "id": 29155,
+      "name": "[G245] I LADRI DEL SIGNORE – GASPARE SAMMARITANO – ED. DEL CAVALLUCCIO 1960",
+      "slug": "g245-i-ladri-del-signore-gaspare-sammaritano-ed-del-cavalluccio-1960",
+      "sku": "1798539436613-522",
+      "url": "https://megacomics.eu/product/g245-i-ladri-del-signore-gaspare-sammaritano-ed-del-cavalluccio-1960/",
+      "current_price": "3.00",
+      "regular_price": "3.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": false,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226824.jpeg"
+    },
+    {
+      "id": 29157,
+      "name": "[G245] IL VANGELO SECONDO GESU CRISTO  – JOSE SAMARAGO – FELTRINELLI",
+      "slug": "g245-il-vangelo-secondo-gesu-cristo-jose-samarago-feltrinelli",
+      "sku": "4M-H2TG-XHO3",
+      "url": "https://megacomics.eu/product/g245-il-vangelo-secondo-gesu-cristo-jose-samarago-feltrinelli/",
+      "current_price": "5.00",
+      "regular_price": "5.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/37262229.jpeg"
+    },
+    {
+      "id": 29159,
+      "name": "[IL VANGELO NARRATO AI BAMBINI – POLLINE 1998",
+      "slug": "il-vangelo-narrato-ai-bambini-polline-1998",
+      "sku": "AD-7PGH-YT8C",
+      "url": "https://megacomics.eu/product/il-vangelo-narrato-ai-bambini-polline-1998/",
+      "current_price": "10.00",
+      "regular_price": "10.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/37263256.jpeg"
+    },
+    {
+      "id": 29161,
+      "name": "[G245] LA GRANDE VOLONTÀ DEL SIGNORE – MESSAGGI DA GESU A MARIA CANDIDA PECI",
+      "slug": "g245-la-grande-volonta-del-signore-messaggi-da-gesu-a-maria-candida-peci",
+      "sku": "1798540223402-501",
+      "url": "https://megacomics.eu/product/g245-la-grande-volonta-del-signore-messaggi-da-gesu-a-maria-candida-peci/",
+      "current_price": "24.00",
+      "regular_price": "24.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226857.jpeg"
+    },
+    {
+      "id": 29163,
+      "name": "[G245] LA COLLEZIONISTA DI LIBRI PROIBITI – CINZIA GIORGIO – NEWTON COMPTON ED.",
+      "slug": "g245-la-collezionista-di-libri-proibiti-cinzia-giorgio-newton-compton-ed",
+      "sku": "1798540580006-451",
+      "url": "https://megacomics.eu/product/g245-la-collezionista-di-libri-proibiti-cinzia-giorgio-newton-compton-ed/",
+      "current_price": "4.00",
+      "regular_price": "4.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226869.jpeg"
+    },
+    {
+      "id": 29165,
+      "name": "[G245] SOLO PER AMORE – BELVA PLAIN – SPERLING E KUPFER",
+      "slug": "g245-solo-per-amore-belva-plain-sperling-e-kupfer",
+      "sku": "1798540929059-594",
+      "url": "https://megacomics.eu/product/g245-solo-per-amore-belva-plain-sperling-e-kupfer/",
+      "current_price": "4.00",
+      "regular_price": "4.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226883.jpeg"
+    },
+    {
+      "id": 29167,
+      "name": "[G245] ASCOLTA CON AMORE – STELVIO BRUNAZZI – HERMES ED.",
+      "slug": "g245-ascolta-con-amore-stelvio-brunazzi-hermes-ed",
+      "sku": "85-6KIK-QPPM",
+      "url": "https://megacomics.eu/product/g245-ascolta-con-amore-stelvio-brunazzi-hermes-ed/",
+      "current_price": "7.00",
+      "regular_price": "7.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226897.jpeg"
+    },
+    {
+      "id": 29169,
+      "name": "[G245] Cittadini del cielo. Catechesi per giovani (Vol. 3)",
+      "slug": "g245-cittadini-del-cielo-catechesi-per-giovani-vol-3",
+      "sku": "RL-X8KI-JUIV",
+      "url": "https://megacomics.eu/product/g245-cittadini-del-cielo-catechesi-per-giovani-vol-3/",
+      "current_price": "4.00",
+      "regular_price": "4.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/37263016.jpeg"
+    },
+    {
+      "id": 29172,
+      "name": "[G245] L’UOMO MISTERO – CANTI E DISCORSI ALLA NAZIONE AFRICA ED. DELL’ARCO 2001",
+      "slug": "g245-luomo-mistero-canti-e-discorsi-alla-nazione-africa-ed-dellarco-2001",
+      "sku": "1H-A3S7-NW8M",
+      "url": "https://megacomics.eu/product/g245-luomo-mistero-canti-e-discorsi-alla-nazione-africa-ed-dellarco-2001/",
+      "current_price": "8.20",
+      "regular_price": "8.20",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/37198113.jpeg"
+    },
+    {
+      "id": 29175,
+      "name": "[G245] I DODICI APOSTOLI – GIUBILEO DELLA CONSACRAZIONE – 2011",
+      "slug": "g245-i-dodici-apostoli-giubileo-della-consacrazione-2011",
+      "sku": "SU-ZXT6-RO4X",
+      "url": "https://megacomics.eu/product/g245-i-dodici-apostoli-giubileo-della-consacrazione-2011/",
+      "current_price": "4.00",
+      "regular_price": "4.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/37198649.jpeg"
+    },
+    {
+      "id": 29179,
+      "name": "[G245] ILLUMINATA PASSIONE – G. BUTTURINI G. COLZANI – ED. MISSIONARIA ITALIANA",
+      "slug": "g245-illuminata-passione-g-butturini-g-colzani-ed-missionaria-italiana",
+      "sku": "CW-WRCK-O7DU",
+      "url": "https://megacomics.eu/product/g245-illuminata-passione-g-butturini-g-colzani-ed-missionaria-italiana/",
+      "current_price": "4.00",
+      "regular_price": "4.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/37263243.jpeg"
+    },
+    {
+      "id": 29181,
+      "name": "Tenersi in forma",
+      "slug": "tenersi-in-forma",
+      "sku": "MJ-D70J-AD0Q",
+      "url": "https://megacomics.eu/product/tenersi-in-forma/",
+      "current_price": "5.00",
+      "regular_price": "5.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226922.jpeg"
+    },
+    {
+      "id": 29183,
+      "name": "[G245] DALLE CALORIE ALLE MOLECOLE – PIER LUIGI ROSSI – ABOCA",
+      "slug": "g245-dalle-calorie-alle-molecole-pier-luigi-rossi-aboca",
+      "sku": "1798543048367-3",
+      "url": "https://megacomics.eu/product/g245-dalle-calorie-alle-molecole-pier-luigi-rossi-aboca/",
+      "current_price": "6.00",
+      "regular_price": "6.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226928.jpeg"
+    },
+    {
+      "id": 29185,
+      "name": "[G245] 50 MINUTI 2 VOLTE ALLA SETTIMANA – MARCO BIANCHI – MONDADORI",
+      "slug": "g245-50-minuti-2-volte-alla-settimana-marco-bianchi-mondadori",
+      "sku": "1798543514741-856",
+      "url": "https://megacomics.eu/product/g245-50-minuti-2-volte-alla-settimana-marco-bianchi-mondadori/",
+      "current_price": "5.00",
+      "regular_price": "5.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226931.jpeg"
+    },
+    {
+      "id": 29187,
+      "name": "[G245] LO SCANDALOSO CORTEGGIAMENTO DEL MARCHESE – LORRAINE HEATH – HARPER COLLINS",
+      "slug": "g245-lo-scandaloso-corteggiamento-del-marchese-lorraine-heath-harper-collins",
+      "sku": "1798543841736-621",
+      "url": "https://megacomics.eu/product/g245-lo-scandaloso-corteggiamento-del-marchese-lorraine-heath-harper-collins/",
+      "current_price": "2.00",
+      "regular_price": "2.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226932.jpeg"
+    },
+    {
+      "id": 29189,
+      "name": "[G245] ONORE IN GIOCO – CHRISTINE MERRIL – HARPER COLLINS",
+      "slug": "g245-onore-in-gioco-christine-merril-harper-collins",
+      "sku": "1798544110292-920",
+      "url": "https://megacomics.eu/product/g245-onore-in-gioco-christine-merril-harper-collins/",
+      "current_price": "2.00",
+      "regular_price": "2.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226943.jpeg"
+    },
+    {
+      "id": 29191,
+      "name": "[G245] GREGOR LA PROFEZIA DEL FLAGELLO – SUZANNE COLLINS – MONDADORI",
+      "slug": "g245-gregor-la-profezia-del-flagello-suzanne-collins-mondadori",
+      "sku": "1798544553603-65",
+      "url": "https://megacomics.eu/product/g245-gregor-la-profezia-del-flagello-suzanne-collins-mondadori/",
+      "current_price": "5.90",
+      "regular_price": "5.90",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226946.jpeg"
+    },
+    {
+      "id": 29193,
+      "name": "[G245] UN INCONTRO FORUNATO – SARAH MALLORY – HARPER COLLINS",
+      "slug": "g245-un-incontro-forunato-sarah-mallory-harper-collins",
+      "sku": "1798544944628-532",
+      "url": "https://megacomics.eu/product/g245-un-incontro-forunato-sarah-mallory-harper-collins/",
+      "current_price": "3.00",
+      "regular_price": "3.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226966.jpeg"
+    },
+    {
+      "id": 29195,
+      "name": "[G245] PICCOLI LIMONI GIALLI – KAIJA INGEMARSSON – MONDADORI",
+      "slug": "g245-piccoli-limoni-gialli-kaija-ingemarsson-mondadori",
+      "sku": "J3-NUV9-BQPM",
+      "url": "https://megacomics.eu/product/g245-piccoli-limoni-gialli-kaija-ingemarsson-mondadori/",
+      "current_price": "4.00",
+      "regular_price": "4.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/37261977.jpeg"
+    },
+    {
+      "id": 29197,
+      "name": "[G245] CAPIRE LA MESSA CON LA BIBBIA -CLAUDE E JAQUELINE LAGARDE -ED. MESSAGGER0",
+      "slug": "g245-capire-la-messa-con-la-bibbia-claude-e-jaqueline-lagarde-ed-messagger0",
+      "sku": "JS-YKJY-C7BB",
+      "url": "https://megacomics.eu/product/g245-capire-la-messa-con-la-bibbia-claude-e-jaqueline-lagarde-ed-messagger0/",
+      "current_price": "12.00",
+      "regular_price": "12.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "LIBRI",
+        "VINTAGE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/37196957.jpeg"
     }
   ]
 }
