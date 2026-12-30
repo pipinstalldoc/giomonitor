@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://megacomics.eu",
-  "updated_at": "2026-12-30T11:52:56+00:00",
+  "updated_at": "2026-12-30T19:30:24+00:00",
   "product_count": 1165,
   "products": [
     {
@@ -24380,7 +24380,9 @@
         "LIBRI",
         "VINTAGE"
       ],
-      "tags": [],
+      "tags": [
+        "LIBRI VINTAGE"
+      ],
       "franchises": [],
       "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226946.jpeg"
     },
@@ -24399,7 +24401,9 @@
         "LIBRI",
         "VINTAGE"
       ],
-      "tags": [],
+      "tags": [
+        "LIBRI VINTAGE"
+      ],
       "franchises": [],
       "image": "https://megacomics.eu/wp-content/uploads/2026/12/39226966.jpeg"
     },
@@ -24418,7 +24422,9 @@
         "LIBRI",
         "VINTAGE"
       ],
-      "tags": [],
+      "tags": [
+        "LIBRI VINTAGE"
+      ],
       "franchises": [],
       "image": "https://megacomics.eu/wp-content/uploads/2026/12/37261977.jpeg"
     },
@@ -24437,7 +24443,9 @@
         "LIBRI",
         "VINTAGE"
       ],
-      "tags": [],
+      "tags": [
+        "LIBRI VINTAGE"
+      ],
       "franchises": [],
       "image": "https://megacomics.eu/wp-content/uploads/2026/12/37196957.jpeg"
     }
