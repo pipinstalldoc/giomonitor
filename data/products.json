@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "https://megacomics.eu",
-  "updated_at": "2026-12-31T09:25:24+00:00",
-  "product_count": 1165,
+  "updated_at": "2026-12-31T17:54:17+00:00",
+  "product_count": 1181,
   "products": [
     {
       "id": 24398,
@@ -24448,6 +24448,315 @@
       ],
       "franchises": [],
       "image": "https://megacomics.eu/wp-content/uploads/2026/12/37196957.jpeg"
+    },
+    {
+      "id": 29206,
+      "name": "LORCANA – 24 BOOSTER BOX – NELLE TERRE OSCURE – (ITA)",
+      "slug": "lorcana-24-booster-box-nelle-terre-oscure-ita",
+      "sku": "1798710107677-14",
+      "url": "https://megacomics.eu/product/lorcana-24-booster-box-nelle-terre-oscure-ita/",
+      "current_price": "120.00",
+      "regular_price": "120.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "Booster Box",
+        "LORCANA",
+        "TRADING CARD GAME"
+      ],
+      "tags": [
+        "PREORDINI"
+      ],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39245545.jpeg"
+    },
+    {
+      "id": 29209,
+      "name": "LORCANA – 24 BOOSTER BOX – INTO THE INKDARK – (ENG)",
+      "slug": "lorcana-24-booster-box-into-the-inkdark-eng",
+      "sku": "1798710107677-14-285",
+      "url": "https://megacomics.eu/product/lorcana-24-booster-box-into-the-inkdark-eng/",
+      "current_price": "140.00",
+      "regular_price": "140.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "Booster Box",
+        "LORCANA",
+        "TRADING CARD GAME"
+      ],
+      "tags": [
+        "PREORDINI"
+      ],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39245552.jpeg"
+    },
+    {
+      "id": 29211,
+      "name": "LORCANA – ILLUMINEER’S TROVE – INTO THE INKDARK – (ENG)",
+      "slug": "lorcana-illumineers-trove-into-the-inkdark-eng",
+      "sku": "1798710107677-14-285-400",
+      "url": "https://megacomics.eu/product/lorcana-illumineers-trove-into-the-inkdark-eng/",
+      "current_price": "55.00",
+      "regular_price": "55.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "Booster Box",
+        "LORCANA",
+        "TRADING CARD GAME"
+      ],
+      "tags": [
+        "PREORDINI"
+      ],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39245555.jpeg"
+    },
+    {
+      "id": 29214,
+      "name": "ONE PIECE – 24 BOOSTER BOX – EB-07 EXTRA BOOSTER – (ENG)",
+      "slug": "one-piece-24-booster-box-eb-07-extra-booster-eng",
+      "sku": "1796980328298-604-604",
+      "url": "https://megacomics.eu/product/one-piece-24-booster-box-eb-07-extra-booster-eng/",
+      "current_price": "144.00",
+      "regular_price": "144.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "Booster Box",
+        "Onepiece",
+        "TRADING CARD GAME"
+      ],
+      "tags": [
+        "PREORDINI"
+      ],
+      "franchises": [
+        "One Piece"
+      ],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39245566.jpeg"
+    },
+    {
+      "id": 29217,
+      "name": "NARUTO CARD GAME – DOUBLE PACK SET VOL. 1 – [DP-01] – (ENG)",
+      "slug": "naruto-card-game-double-pack-set-vol-1-dp-01-eng",
+      "sku": "1798711542951-393",
+      "url": "https://megacomics.eu/product/naruto-card-game-double-pack-set-vol-1-dp-01-eng/",
+      "current_price": "20.00",
+      "regular_price": "20.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": false,
+      "categories": [
+        "ALTRI TCG"
+      ],
+      "tags": [
+        "PREORDINI"
+      ],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39245573.jpeg"
+    },
+    {
+      "id": 29220,
+      "name": "TALISMAN – QUARTA EDIZIONE – GIOCHI UNITI",
+      "slug": "talisman-quarta-edizione-giochi-uniti",
+      "sku": "1798713973498-603",
+      "url": "https://megacomics.eu/product/talisman-quarta-edizione-giochi-uniti/",
+      "current_price": "50.00",
+      "regular_price": "50.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "GIOCHI DA TAVOLO"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39245709.jpeg"
+    },
+    {
+      "id": 29228,
+      "name": "AQUARETTO – ABACUSSPIELE",
+      "slug": "aquaretto-abacusspiele",
+      "sku": "1798714415153-459",
+      "url": "https://megacomics.eu/product/aquaretto-abacusspiele/",
+      "current_price": "32.00",
+      "regular_price": "32.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "GIOCHI DA TAVOLO"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39245724.jpeg"
+    },
+    {
+      "id": 29230,
+      "name": "CIVILIZATION: GUERRA E PACE – GIOCHI UNITI",
+      "slug": "civilization-guerra-e-pace-giochi-uniti",
+      "sku": "1798714589401-965",
+      "url": "https://megacomics.eu/product/civilization-guerra-e-pace-giochi-uniti/",
+      "current_price": "45.00",
+      "regular_price": "45.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "GIOCHI DA TAVOLO"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39245734.jpeg"
+    },
+    {
+      "id": 29232,
+      "name": "PUZZLE 4D CITYSCAPE GAME OF THRONES: WESTEROS",
+      "slug": "puzzle-4d-cityscape-game-of-thrones-westeros",
+      "sku": "1798714873234-258",
+      "url": "https://megacomics.eu/product/puzzle-4d-cityscape-game-of-thrones-westeros/",
+      "current_price": "50.00",
+      "regular_price": "50.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "PUZZLE"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39245763.jpeg"
+    },
+    {
+      "id": 29234,
+      "name": "MONDO – DV GIOCHI",
+      "slug": "mondo-dv-giochi",
+      "sku": "1798715178519-864",
+      "url": "https://megacomics.eu/product/mondo-dv-giochi/",
+      "current_price": "40.00",
+      "regular_price": "40.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "GIOCHI DA TAVOLO"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39245778.jpeg"
+    },
+    {
+      "id": 29236,
+      "name": "LEONARDO DA VINCI GIOCO DA TAVOLO – ACCHITTOCCA",
+      "slug": "leonardo-da-vinci-gioco-da-tavolo-acchittocca",
+      "sku": "1798715363361-560",
+      "url": "https://megacomics.eu/product/leonardo-da-vinci-gioco-da-tavolo-acchittocca/",
+      "current_price": "39.00",
+      "regular_price": "39.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "GIOCHI DA TAVOLO"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39245784.jpeg"
+    },
+    {
+      "id": 29238,
+      "name": "STAR WARS ESCAPE GAME UNLOCK! (ITA) – ASMODEE",
+      "slug": "star-wars-escape-game-unlock-ita-asmodee",
+      "sku": "1798715571532-622",
+      "url": "https://megacomics.eu/product/star-wars-escape-game-unlock-ita-asmodee/",
+      "current_price": "38.90",
+      "regular_price": "38.90",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "GIOCHI DA TAVOLO"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39245790.jpeg"
+    },
+    {
+      "id": 29240,
+      "name": "ARKAHAM HORROR IL RICHIAMO DO CTHULUH – NEXUS",
+      "slug": "arkaham-horror-il-richiamo-do-cthuluh-nexus",
+      "sku": "1798715782827-122",
+      "url": "https://megacomics.eu/product/arkaham-horror-il-richiamo-do-cthuluh-nexus/",
+      "current_price": "29.90",
+      "regular_price": "29.90",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "GIOCHI DA TAVOLO",
+        "Giochi da tavolo Vintage"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39245795.jpeg"
+    },
+    {
+      "id": 29241,
+      "name": "CARCASSONNE: CORSA ALL’ORO – CORSA ALL’ORO",
+      "slug": "carcassonne-corsa-alloro-corsa-alloro",
+      "sku": "1798716033552-892",
+      "url": "https://megacomics.eu/product/carcassonne-corsa-alloro-corsa-alloro/",
+      "current_price": "35.00",
+      "regular_price": "35.00",
+      "currency": "EUR",
+      "on_sale": false,
+      "in_stock": true,
+      "categories": [
+        "GIOCHI DA TAVOLO"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/giochi_carcassonnecorsaalloro_megacomics.jpeg"
+    },
+    {
+      "id": 29244,
+      "name": "TOPOLINO LA GRANDE STORIA – BOX SET FRANCOBOLLI METALLICI – PANINI COMICS",
+      "slug": "topolino-la-grande-storia-box-set-francobolli-metallici-panini-comics",
+      "sku": "1798718002938-581",
+      "url": "https://megacomics.eu/product/topolino-la-grande-storia-box-set-francobolli-metallici-panini-comics/",
+      "current_price": "37.90",
+      "regular_price": "39.90",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "FUMETTI"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39246508.jpeg"
+    },
+    {
+      "id": 29246,
+      "name": "PAPERINO LA GRANDE STORIA – BOX SET FRANCOBOLLI METALLICI – PANINI COMICS",
+      "slug": "paperino-la-grande-storia-box-set-francobolli-metallici-panini-comics",
+      "sku": "1798718002938-581-327",
+      "url": "https://megacomics.eu/product/paperino-la-grande-storia-box-set-francobolli-metallici-panini-comics/",
+      "current_price": "37.90",
+      "regular_price": "39.90",
+      "currency": "EUR",
+      "on_sale": true,
+      "in_stock": true,
+      "categories": [
+        "FUMETTI"
+      ],
+      "tags": [],
+      "franchises": [],
+      "image": "https://megacomics.eu/wp-content/uploads/2026/12/39246516.jpeg"
     }
   ]
 }
