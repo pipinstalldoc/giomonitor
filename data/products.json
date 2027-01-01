@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://megacomics.eu",
-  "updated_at": "2027-01-01T06:53:03+00:00",
+  "updated_at": "2027-01-01T16:41:44+00:00",
   "product_count": 1181,
   "products": [
     {
@@ -20598,7 +20598,7 @@
       "regular_price": "150.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "Booster Box",
         "Onepiece"
@@ -24525,7 +24525,7 @@
       "regular_price": "144.00",
       "currency": "EUR",
       "on_sale": false,
-      "in_stock": true,
+      "in_stock": false,
       "categories": [
         "Booster Box",
         "Onepiece",
